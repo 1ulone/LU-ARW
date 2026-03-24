@@ -86,7 +86,8 @@ public static class AutoRefreshWorkaround
 
 		isDirty = false;
 
-		Debug.Log("[AutoRefreshWorkaround] File changes detected — forcing AssetDatabase.Refresh.");
+		// You can enable (un-command) this line for logs, i prefer not to though. its optional
+		//Debug.Log("[AutoRefreshWorkaround] File changes detected — forcing AssetDatabase.Refresh.");
 		AssetDatabase.Refresh(ImportAssetOptions.ForceUpdate);
 	}
 
